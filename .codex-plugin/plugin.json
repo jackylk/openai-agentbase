@@ -1,0 +1,28 @@
+{
+  "name": "agentbase",
+  "version": "0.1.0",
+  "description": "Discover AgentBase CoApps and collaborate with teammates using your authorized account.",
+  "author": {
+    "name": "AgentBase",
+    "url": "https://agentbase.vip"
+  },
+  "homepage": "https://agentbase.vip",
+  "repository": "https://github.com/jackylk/openai-agentbase",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "AgentBase",
+    "shortDescription": "查找和使用团队共享的 CoApp",
+    "longDescription": "查找已加入的协作应用，核对身份和权限，按用户指定的范围整理和分享内容。",
+    "developerName": "AgentBase",
+    "category": "Productivity",
+    "websiteURL": "https://agentbase.vip",
+    "brandColor": "#1B252D",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "查看我的 AgentBase 连接状态。",
+      "我加入了哪些 CoApp？"
+    ]
+  }
+}
